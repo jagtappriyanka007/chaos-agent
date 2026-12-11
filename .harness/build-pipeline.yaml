@@ -1,0 +1,20 @@
+pipeline:
+  name: chaos-agent-ci-pipeline
+  identifier: chaos_agent_ci_pipeline
+  projectIdentifier: CSDemo
+  orgIdentifier: WiproPOC
+  tags: {}
+
+  template:
+    templateRef: skillbuildpipeline
+    versionLabel: v1
+
+    templateInputs:
+      properties:
+        ci:
+          codebase:
+            repoName: chaos-agent
+            build:
+              type: branch
+              spec:
+                branch: main
